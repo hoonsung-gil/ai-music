@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Secrets / Credentials
+.env
+config/token.json
+config/client_secret.json
+
+# Generated artifacts (Junction Links → C:\lofi-bot-data\)
+output/
+logs/
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
