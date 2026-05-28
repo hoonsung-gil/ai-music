@@ -1,6 +1,6 @@
 # STATUS
 
-**Claude 마지막 확인**: 2026-05-27 16:22:31
+**Claude 마지막 확인**: 2026-05-28 16:41:36
 
 ## 현재 상태
 
@@ -18,8 +18,11 @@
 
 ## 최근 변경
 
-### ✅ Phase 0: Windows 환경 준비 (2026-05-27, 커밋 예정)
+### ✅ Phase 0: Windows 환경 준비 (2026-05-27, a6d328d)
 Python 3.11 venv + FFmpeg + 디렉토리 구조 + Junction Link 구축 완료. Phase 1 진행 가능 상태.
+
+### ✅ suno/ 곡 카탈로그 구조 (2026-05-28, 커밋 예정)
+음악 스타일 기준 5개 카테고리(lofi-chill/jazz/piano/ambient/rain) + 곡 메타데이터 .md 템플릿 + 카테고리별 Suno 프롬프트 가이드 README 작성.
 
 ## 메모
 
